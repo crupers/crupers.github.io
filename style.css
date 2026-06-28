@@ -1,0 +1,116 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+
+main{
+    background-color: #b4b3b3;
+}
+
+header {
+    background-color: black;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: right;
+}
+
+.logo img {
+    width: 100px;
+    height: 130px;
+    display: block;
+}
+
+.menu ul {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+}
+
+.menu li {
+    display: inline-block;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.info-block {
+    background-color: black;
+    text-align: center;
+    padding: 2%;
+}
+
+.info-block h1 {
+    color: white;
+    margin: 15px 0;
+}
+
+.info-block h3 {
+    color: white;
+    margin-bottom: 20px;
+}
+
+.info-block h4 {
+    color: white;
+    margin: 5px 0;
+    font-weight: normal;
+}
+
+.photo-block {
+    padding: 20px 0;
+    text-align: center;
+    border-radius: 5px;
+}
+
+.photo img {
+    width: 600px;
+    height: auto;
+    border-radius: 5px;
+    border: 2px solid #ddd;
+}
+
+.competencies {
+    background-color: #f9f9f9;
+    padding: 30px 40px;
+    border-radius: 5px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.competencies h3 {
+    color: #333;
+    text-align: center;
+    font-size: 22px;
+}
+
+.competencies p {
+    color: #666;
+    font-size: 16px;
+    text-align: left;
+}
+
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+}
+
+.social {
+    margin-top: 10px;
+}
